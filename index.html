@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fayis Kamal | Graphic Designer & Visual Artist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* A very light gray, almost white */
+        }
+        /* Animation for elements fading in on scroll */
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in-section.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .nav-link {
+            position: relative;
+            transition: color 0.3s;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #3b82f6; /* Blue accent */
+            transition: width 0.3s;
+        }
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+        .btn-primary {
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+        }
+        .card {
+            background-color: #ffffff;
+            border: 1px solid #e5e7eb;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.07);
+        }
+    </style>
+</head>
+<body class="text-slate-700">
+
+    <!-- Header & Navigation --><header class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-slate-200">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold text-slate-800">Fayis Kamal</a>
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="#about" class="nav-link text-slate-600 hover:text-blue-600">About</a>
+                <a href="#experience" class="nav-link text-slate-600 hover:text-blue-600">Experience</a>
+                <a href="#education" class="nav-link text-slate-600 hover:text-blue-600">Education</a>
+                <a href="#skills" class="nav-link text-slate-600 hover:text-blue-600">Skills</a>
+                <a href="#projects" class="nav-link text-slate-600 hover:text-blue-600">Projects</a>
+                <a href="#contact" class="nav-link text-slate-600 hover:text-blue-600">Contact</a>
+            </div>
+            <!-- Mobile Menu Button --><button id="mobile-menu-button" class="md:hidden text-slate-700 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu --><div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#about" class="block py-2 text-slate-600 hover:text-blue-600">About</a>
+            <a href="#experience" class="block py-2 text-slate-600 hover:text-blue-600">Experience</a>
+            <a href="#education" class="block py-2 text-slate-600 hover:text-blue-600">Education</a>
+            <a href="#skills" class="block py-2 text-slate-600 hover:text-blue-600">Skills</a>
+            <a href="#projects" class="block py-2 text-slate-600 hover:text-blue-600">Projects</a>
+            <a href="#contact" class="block py-2 text-slate-600 hover:text-blue-600">Contact</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12 md:py-20">
+
+        <!-- Home / About Me Section --><section id="about" class="min-h-[80vh] flex flex-col md:flex-row items-center justify-center fade-in-section">
+            <div class="md:w-2/3 text-center md:text-left mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-6xl font-bold text-slate-900 mb-4">Fayis Kamal</h1>
+                <p class="text-xl md:text-2xl text-blue-600 font-medium mb-6">Graphic Designer | Illustrator | Visual Artist</p>
+                <p class="text-lg text-slate-600 max-w-2xl mx-auto md:mx-0 mb-8">
+                    A creative and detail-oriented graphic designer with a passion for crafting beautiful and effective visual solutions. Proficient in a wide range of design tools and techniques.
+                </p>
+                <div class="flex justify-center md:justify-start space-x-4">
+                    <a href="#contact" class="btn-primary bg-blue-600 text-white font-semibold py-3 px-6 rounded-lg shadow-md hover:bg-blue-700">Get in Touch</a>
+                    <a href="https://drive.google.com/file/d/1naY2iU9lSgTUKJjQK_n1RJKA_p5Lxqh4/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-primary bg-white text-slate-700 font-semibold py-3 px-6 rounded-lg border border-slate-300 hover:bg-slate-50">View CV</a>
+                </div>
+            </div>
+            <div class="md:w-1/3 flex justify-center">
+                <div class="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden shadow-2xl border-4 border-white">
+                    <img src="https://res.cloudinary.com/dpliz8xbz/image/upload/v1760954111/my_qcek1o.jpg" alt="Fayis Kamal" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='https://placehold.co/400x400/e2e8f0/64748b?text=FK';">
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section --><section id="experience" class="py-16 md:py-24 fade-in-section">
+            <h2 class="text-3xl font-bold text-center text-slate-800 mb-12">Professional Experience</h2>
+            <div class="max-w-3xl mx-auto space-y-8 relative">
+                <!-- Vertical Line --><div class="absolute left-4 md:left-1/2 top-2 h-full w-0.5 bg-slate-200"></div>
+                
+                <!-- Experience Item 1 --><div class="relative flex items-start">
+                    <div class="absolute left-4 md:left-1/2 top-2 -ml-2 w-4 h-4 rounded-full bg-blue-600 border-2 border-white"></div>
+                    <div class="pl-10 md:pl-0 md:w-1/2 md:pr-8 md:text-right">
+                        <p class="font-semibold text-slate-500">2023 - Present</p>
+                    </div>
+                    <div class="md:w-1/2 md:pl-8">
+                        <div class="card p-6 rounded-lg shadow-sm">
+                            <h3 class="font-bold text-lg text-slate-900">Graphic Designer</h3>
+                            <p class="text-slate-600 mb-3"><a href="https://www.instagram.com/ruwaq_educationalhub?igsh=dDJlcmEzamYyMzQy" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600 underline">Ruwaq Educational Hubs</a></p>
+                            <ul class="list-disc list-inside text-slate-500 text-sm space-y-1">
+                                <li>Created engaging posters for various events and campaigns.</li>
+                                <li>Managed and curated content for their social media platforms.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Item 2 --><div class="relative flex items-start">
+                    <div class="absolute left-4 md:left-1/2 top-2 -ml-2 w-4 h-4 rounded-full bg-blue-600 border-2 border-white"></div>
+                    <div class="pl-10 md:pl-0 md:w-1/2 md:pr-8 md:text-right">
+                        <p class="font-semibold text-slate-500">Jan 2024 - May 2025</p>
+                    </div>
+                    <div class="md:w-1/2 md:pl-8">
+                        <div class="card p-6 rounded-lg shadow-sm">
+                            <h3 class="font-bold text-lg text-slate-900">Online Language Instructor (Arabic & Malayalam)</h3>
+                            <p class="text-slate-600 mb-3">Arabic college Palakkad - Remote</p>
+                            <ul class="list-disc list-inside text-slate-500 text-sm space-y-1">
+                                <li>Conducted interactive online classes for diverse age groups.</li>
+                                <li>Designed engaging virtual lessons using tools like Zoom and Google Meet.</li>
+                                <li>Developed digital learning materials to enhance language acquisition.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Item 3 --><div class="relative flex items-start">
+                     <div class="absolute left-4 md:left-1/2 top-2 -ml-2 w-4 h-4 rounded-full bg-blue-600 border-2 border-white"></div>
+                     <div class="pl-10 md:pl-0 md:w-1/2 md:pr-8 md:text-right">
+                        <p class="font-semibold text-slate-500">July 2023 - Current</p>
+                    </div>
+                    <div class="md:w-1/2 md:pl-8">
+                        <div class="card p-6 rounded-lg shadow-sm">
+                            <h3 class="font-bold text-lg text-slate-900">Academic & Career Consultant</h3>
+                            <p class="text-slate-600 mb-3">Avodha Skill Training Platform, India</p>
+                            <ul class="list-disc list-inside text-slate-500 text-sm space-y-1">
+                                <li>Supported students with tailored coaching to reach curriculum goals.</li>
+                                <li>Utilised educational technology for dynamic remote tutoring.</li>
+                                <li>Contributed to academic course development through planning.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Education Section --><section id="education" class="py-16 md:py-24 bg-white rounded-2xl fade-in-section">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl font-bold text-center text-slate-800 mb-12">Education</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="card p-6 rounded-lg">
+                        <p class="text-sm text-blue-600 font-medium mb-1">July 2024 - Ongoing</p>
+                        <h3 class="font-bold text-lg text-slate-900">Master of Arts in Arabic Literature</h3>
+                        <p class="text-slate-600">Indira Gandhi National Open University</p>
+                    </div>
+                    <div class="card p-6 rounded-lg">
+                        <p class="text-sm text-blue-600 font-medium mb-1">June 2024 - Ongoing</p>
+                        <h3 class="font-bold text-lg text-slate-900">Master of Arts in Language and Literature</h3>
+                        <p class="text-slate-600">Coordination of Islamic Colleges, Kerala</p>
+                    </div>
+                    <div class="card p-6 rounded-lg">
+                        <p class="text-sm text-blue-600 font-medium mb-1">2019 - 2023</p>
+                        <h3 class="font-bold text-lg text-slate-900">Bachelor of Arts In English</h3>
+                        <p class="text-slate-600">University of Calicut, Kerala</p>
+                    </div>
+                    <div class="card p-6 rounded-lg">
+                        <p class="text-sm text-blue-600 font-medium mb-1">2018 - 2024</p>
+                        <h3 class="font-bold text-lg text-slate-900">Bachelor of Arts in Islamic and Religious Studies</h3>
+                        <p class="text-slate-600">Coordination of Islamic Colleges, Kerala</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section --><section id="skills" class="py-16 md:py-24 fade-in-section">
+            <h2 class="text-3xl font-bold text-center text-slate-800 mb-12">Skills & Expertise</h2>
+            <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="space-y-2">
+                    <div class="w-16 h-16 mx-auto bg-blue-100 text-blue-600 rounded-full flex items-center justify-center text-2xl">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M7 7h.01M7 3h5a2 2 0 012 2v5a2 2 0 01-2 2H7a2 2 0 01-2-2V5a2 2 0 012-2zm0 0v11m0-11h11m0 11V3m0 11H3m11 0h7m-7 0V3" />
+                        </svg>
+                    </div>
+                    <p class="font-semibold">Branding & Identity</p>
+                </div>
+                <div class="space-y-2">
+                    <div class="w-16 h-16 mx-auto bg-blue-100 text-blue-600 rounded-full flex items-center justify-center text-2xl">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                             <path stroke-linecap="round" stroke-linejoin="round" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" />
+                        </svg>
+                    </div>
+                    <p class="font-semibold">Illustration</p>
+                </div>
+                <div class="space-y-2">
+                    <div class="w-16 h-16 mx-auto bg-blue-100 text-blue-600 rounded-full flex items-center justify-center text-2xl">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m4 0v2M3 19h18M5 15h14M9 11h6" />
+                        </svg>
+                    </div>
+                    <p class="font-semibold">Typography</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Learned Tools Section --><section id="tools" class="py-16 md:py-24 bg-white rounded-2xl fade-in-section">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl font-bold text-center text-slate-800 mb-12">Tools I Use</h2>
+                <div class="flex flex-wrap justify-center items-center gap-8 md:gap-12">
+                    <div class="text-center group">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Adobe_Photoshop_CC_icon.svg" alt="Adobe Photoshop" class="h-16 w-16 mx-auto transition-transform duration-300 group-hover:scale-110">
+                        <p class="mt-2 text-slate-600 font-medium">Photoshop</p>
+                    </div>
+                    <div class="text-center group">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/f/fb/Adobe_Illustrator_CC_icon.svg" alt="Adobe Illustrator" class="h-16 w-16 mx-auto transition-transform duration-300 group-hover:scale-110">
+                        <p class="mt-2 text-slate-600 font-medium">Illustrator</p>
+                    </div>
+                    <div class="text-center group">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/4/48/Adobe_InDesign_CC_icon.svg" alt="Adobe InDesign" class="h-16 w-16 mx-auto transition-transform duration-300 group-hover:scale-110">
+                        <p class="mt-2 text-slate-600 font-medium">InDesign</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects / Publications Section --><section id="projects" class="py-16 md:py-24 fade-in-section">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl font-bold text-center text-slate-800 mb-12">Projects & Portfolio</h2>
+                <div class="text-center text-slate-600">
+                    <p class="mb-8">Explore a collection of my graphic design work, including branding projects, UI/UX case studies, and illustrations by clicking the link below.</p>
+                    <div class="flex justify-center">
+                        <a href="https://drive.google.com/drive/folders/10hTRU1snoooLbWXX5fz2tKZK0FwBSVek" target="_blank" rel="noopener noreferrer" class="card p-8 rounded-lg text-left w-full md:w-2/3 lg:w-1/2 group">
+                            <h3 class="font-bold text-xl text-slate-900 group-hover:text-blue-600 transition-colors">View My Graphic Design Portfolio</h3>
+                            <p class="text-slate-600 mt-2">Click here to see a variety of my work on Google Drive.</p>
+                            <div class="mt-4 text-blue-600 font-semibold flex items-center">
+                                Explore Portfolio 
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                                </svg>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section --><section id="contact" class="py-16 md:py-24 bg-slate-800 text-white rounded-2xl fade-in-section">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-3xl font-bold mb-4">Let's Connect</h2>
+                <p class="text-slate-300 mb-8">
+                    I'm open to new opportunities and collaborations. Feel free to reach out via email or connect with me on social media.
+                </p>
+                <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-6 mb-10">
+                    <a href="mailto:Kamalfayis7@gmail.com" class="text-lg hover:text-blue-400 transition-colors">Kamalfayis7@gmail.com</a>
+                    <span class="hidden md:block text-slate-500">|</span>
+                    <a href="tel:+918086029147" class="text-lg hover:text-blue-400 transition-colors">+91 8086029147</a>
+                </div>
+                <!-- This form is a template. For it to send emails, you'll need a backend service like Formspree or Netlify Forms --><form action="mailto:Kamalfayis7@gmail.com" method="post" enctype="text/plain" class="w-full max-w-lg mx-auto text-left space-y-4">
+                    <input type="text" name="name" placeholder="Your Name" required class="w-full p-3 rounded-md bg-slate-700 border border-slate-600 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <input type="email" name="email" placeholder="Your Email" required class="w-full p-3 rounded-md bg-slate-700 border border-slate-600 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <textarea name="message" placeholder="Your Message" rows="5" required class="w-full p-3 rounded-md bg-slate-700 border border-slate-600 focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                    <button type="submit" class="w-full btn-primary bg-blue-600 text-white font-semibold py-3 px-6 rounded-lg hover:bg-blue-700">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer --><footer class="bg-white">
+        <div class="container mx-auto px-6 py-8">
+            <div class="flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+                <p class="text-slate-500">&copy; 2025 Fayis Kamal. All Rights Reserved.</p>
+                <div class="flex justify-center space-x-4 mt-4 md:mt-0">
+                    <!-- Replace '#' with your actual social media links --><a href="https://www.linkedin.com/in/fayis-kamal-480946356/" target="_blank" rel="noopener noreferrer" class="text-slate-500 hover:text-blue-600 transition-colors">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" clip-rule="evenodd"/></svg>
+                    </a>
+                    <a href="https://www.instagram.com/kamal_.fk?igsh=MWY4MDczeDE2eXltag==" target="_blank" rel="noopener noreferrer" class="text-slate-500 hover:text-blue-600 transition-colors">
+                         <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.85s-.012 3.584-.07 4.85c-.148 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07s-3.584-.012-4.85-.07c-3.252-.148-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.85s.012-3.584.07-4.85c.148-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.85-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948s.014 3.667.072 4.947c.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072s3.667-.014 4.947-.072c4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948s-.014-3.667-.072-4.947c-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.689-.073-4.948-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44 1.441-.645 1.441-1.44-.645-1.44-1.441-1.44z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Active navigation link highlighting on scroll
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+        
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (pageYOffset >= sectionTop - 60) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').includes(current)) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Fade-in effect on scroll
+        const faders = document.querySelectorAll('.fade-in-section');
+        const appearOptions = {
+            threshold: 0.2, // Trigger when 20% of the element is visible
+            rootMargin: "0px 0px -50px 0px" // Start a little earlier
+        };
+        const appearOnScroll = new IntersectionObserver(function(entries, appearOnScroll) {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) {
+                    return;
+                } else {
+                    entry.target.classList.add('is-visible');
+                    appearOnScroll.unobserve(entry.target);
+                }
+            });
+        }, appearOptions);
+
+        faders.forEach(fader => {
+            appearOnScroll.observe(fader);
+        });
+
+    </script>
+</body>
+</html>
+
